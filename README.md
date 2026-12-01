@@ -13,7 +13,7 @@ I am a first-year undergraduate majoring in AI, learning Python and AI workflows
 
 ## 近期动态 / Recent Deliveries
 
-- **2026-12-01 · JJH Builds 合成回放、算法算例与主题化文档。** 在脱敏公开仓上线请求交付、审批、429 限流换路和雷达升维四种合成工作回放，并改进手机端异常与换路提示（[公开仓 PR #2](https://github.com/jjh-python667/jjh-builds-platform-public/pull/2) · [PR #4](https://github.com/jjh-python667/jjh-builds-platform-public/pull/4)）；在作品集主位与案例页补齐五段可展开算法算例及随主题切换的工作原理、数据架构入口（[案例页](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [作品集 PR #4](https://github.com/jjh-python667/jjh-python667.github.io/pull/4) · [PR #8](https://github.com/jjh-python667/jjh-python667.github.io/pull/8) · [PR #9](https://github.com/jjh-python667/jjh-python667.github.io/pull/9)）。
+- **2026-12-01 · JJH Builds 合成回放、中文文档与算法算例。** 脱敏公开仓发布了中文工作原理和数据流说明，提供请求交付、独立审批、429 限流换路和雷达升维四种分步回放，手机端也能看到当前步骤与异常。作品集案例页提供五个可复算的算法算例，原理和数据架构文档随作品集切换主题。[公开仓 PR #1](https://github.com/jjh-python667/jjh-builds-platform-public/pull/1) · [PR #2](https://github.com/jjh-python667/jjh-builds-platform-public/pull/2) · [PR #4](https://github.com/jjh-python667/jjh-builds-platform-public/pull/4) · [案例页](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [作品集 PR #4](https://github.com/jjh-python667/jjh-python667.github.io/pull/4) · [PR #8](https://github.com/jjh-python667/jjh-python667.github.io/pull/8) · [PR #9](https://github.com/jjh-python667/jjh-python667.github.io/pull/9)。
 - **2026-12-01 · 平台工程独立示例。** 把动态能力雷达（模拟样本从七维逐步升到十维）和后端构建指纹（校验源码相对路径与原始字节）整理成中文示例，使用合成数据并附有本地测试。[查看示例与运行方法](https://github.com/jjh-python667/platform-module-examples)
 - **2026-11-29 · 资讯台与优惠门户进展。** 提交了资讯台 GitHub 登录整合改动，目前在审阅中（[资讯台 PR #5](https://github.com/jjh-python667/newsdesk/pull/5)）；此前已修复 Deal Hunter 在 Workers 上的 GitHub 登录重定向（[Deal Hunter PR #13](https://github.com/jjh-python667/dealhunter/pull/13)）。
 
@@ -21,7 +21,7 @@ I am a first-year undergraduate majoring in AI, learning Python and AI workflows
 
 Below is a selection of my public projects, notes, and exercises, ordered with **JJH Builds** first to match the portfolio.
 
-## 主项目与公开作品 / Projects
+## 精选作品 / Featured Work
 
 ### 主项目 · [JJH Builds 平台（脱敏公开版）](https://github.com/jjh-python667/jjh-builds-platform-public)
 
@@ -31,15 +31,15 @@ Below is a selection of my public projects, notes, and exercises, ordered with *
 
 Personal local AI platform (published as a desensitized source snapshot and synthetic replay): connects Studio task dispatch, independent approvals, checkpoint resume, model channel routing, usage receipts, dynamic capability radar, and build fingerprint verification, with standalone runnable module examples and local tests.
 
-[工作回放 / Replay](https://jjh-python667.github.io/jjh-builds-platform-public/) · [案例介绍 / Case Study](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [算法算例 / Algorithms](https://jjh-python667.github.io/projects/jjh-builds-platform.html#algorithms) · [公开源码 / Source](https://github.com/jjh-python667/jjh-builds-platform-public) · [模块示例 / Examples](https://github.com/jjh-python667/platform-module-examples)
+[工作回放 / Replay](https://jjh-python667.github.io/jjh-builds-platform-public/) · [案例介绍 / Case Study](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [算法算例 / Algorithms](https://jjh-python667.github.io/projects/jjh-builds-platform.html#algorithms) · [公开源码 / Source](https://github.com/jjh-python667/jjh-builds-platform-public) · [模块示例 / Examples](https://github.com/jjh-python667/platform-module-examples) · [开发记录 / Development Log](https://jjh-python667.github.io/projects/jjh-builds-platform.html#dev-log)
 
 ### [全球羊毛情报中心 · Deal Hunter](https://github.com/jjh-python667/dealhunter)
 
 `TypeScript · Cloudflare Workers · D1`
 
-用 Cloudflare Workers 和 D1 汇总公开优惠，先看中文简介、再核对原文条件。门户首页、AI 与云服务频道和可分享的详情页已上线；推荐榜正在 GitHub 审阅。
+用 Cloudflare Workers 和 D1 汇总公开优惠，先看中文简介、再核对原文条件。门户首页、AI 与云服务频道和可分享的详情页已上线。首页推荐榜提案（PR #4）已关闭，未合并。
 
-A public deals portal on Cloudflare Workers and D1 that pairs Chinese summaries with source-condition checks, featuring AI and cloud channels and shareable deal pages. The recommendations leaderboard is under review on GitHub.
+A public deals portal on Cloudflare Workers and D1 that pairs Chinese summaries with source-condition checks, featuring AI and cloud channels and shareable deal pages. The proposed recommendations leaderboard (PR #4) was closed without merging.
 
 [源码 / Source](https://github.com/jjh-python667/dealhunter) · [线上 / Live](https://dealhunter.gongjiang667.workers.dev/) · [介绍 / About](https://jjh-python667.github.io/projects/dealhunter.html) · [推荐榜 PR](https://github.com/jjh-python667/dealhunter/pull/4)
 
@@ -73,18 +73,6 @@ Personal learning agent (v0.4.0). Upload a PDF, Word, TXT, or Markdown file, the
 
 [源码 / Source](https://github.com/jjh-python667/personal-learning-agent) · [介绍 / About](https://jjh-python667.github.io/projects/personal-learning-agent.html)
 
-### [作品集 · jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)
-
-`HTML · CSS · JavaScript · Node.js · GitHub Actions`
-
-用无额外 npm 依赖的自建脚本构建并通过 GitHub Pages 发布的静态作品集，集中展示 JJH Builds 案例与上述公开项目，附有每日链接与无障碍巡检。
-
-Static portfolio built with zero-npm-dependency Node.js scripts and published on GitHub Pages, featuring the JJH Builds case study and automated daily link and accessibility patrols.
-
-[源码 / Source](https://github.com/jjh-python667/jjh-python667.github.io) · [打开 / Open](https://jjh-python667.github.io/)
-
-## 笔记和练习 / Notes and practice
-
 ### [星球大战 mini · star-wars-mini](https://github.com/jjh-python667/star-wars-mini)
 
 `Python · Pygame`
@@ -102,6 +90,18 @@ A Python and Pygame shooter exercise based on the Alien Invasion project in *Pyt
 Conceptual notes on continuous conversation, async tasks, and multi-role work. This is not product source code, and the repository contains no secrets.
 
 [源码 / Source](https://github.com/jjh-python667/grokbot-workflow-notes) · [介绍 / About](https://jjh-python667.github.io/projects/grokbot-workflow-notes.html)
+
+## 作品集与其他记录 / Portfolio and Other Notes
+
+### [作品集 · jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)
+
+`HTML · CSS · JavaScript · Node.js · GitHub Actions`
+
+用无额外 npm 依赖的自建脚本构建并通过 GitHub Pages 发布的静态作品集，集中展示 JJH Builds 案例与上述公开项目，附有每日链接与无障碍巡检。
+
+Static portfolio built with zero-npm-dependency Node.js scripts and published on GitHub Pages, featuring the JJH Builds case study and automated daily link and accessibility patrols.
+
+[源码 / Source](https://github.com/jjh-python667/jjh-python667.github.io) · [打开 / Open](https://jjh-python667.github.io/)
 
 ### [大肥鱼 · 雨酱](https://github.com/jjh-python667/yujiang-deepseek)
 
