@@ -10,9 +10,15 @@ I am a first-year undergraduate majoring in AI, and I am learning Python. Practi
 [![GitHub stars received](https://img.shields.io/github/stars/jjh-python667?style=flat-square)](https://github.com/jjh-python667?tab=repositories)
 [![GitHub followers](https://img.shields.io/github/followers/jjh-python667?style=flat-square)](https://github.com/jjh-python667?tab=followers)
 
-下面是九个公开的项目、笔记和练习。
+## 近期动态
 
-Below are nine public projects, notes, and exercises.
+- **2026-12-01 · 平台工程示例。** 我把动态能力雷达和后端构建指纹整理成中文示例。雷达用模拟样本演示从七维逐步升到十维，指纹示例展示源码字节变化如何影响构建标识。两部分都附有本地测试。 [查看示例与运行方法](https://github.com/jjh-python667/platform-module-examples)
+- **2026-12-01 · 作品集。** 我补了一页个人平台案例，介绍本机控制面、任务协议和隔离执行的设计。 [作品集 PR #4](https://github.com/jjh-python667/jjh-python667.github.io/pull/4)
+- **2026-11-29 · 资讯台。** 我提交了 GitHub 登录流程的改动，目前在审阅中。 [资讯台 PR #5](https://github.com/jjh-python667/newsdesk/pull/5)
+
+下面是我整理的公开项目、笔记和练习。
+
+Below is a selection of my public projects, notes, and exercises.
 
 ## 小项目 / Projects
 
