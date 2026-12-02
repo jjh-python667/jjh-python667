@@ -4,7 +4,7 @@
 
 I am a first-year undergraduate majoring in AI, learning Python and AI workflows. My lead project is **JJH Builds**, a local AI workspace and control plane that connects task dispatch, approvals, model routing, usage receipts, and an evidence-based capability radar. Next I plan to study C / C++, algorithms, and NumPy.
 
-- **公开作品集 / Portfolio:** [jjh-python667.github.io](https://jjh-python667.github.io/)
+- **公开作品集 / Portfolio:** [jjh-python667.github.io](https://jjh-python667.github.io/) · [项目网络 / Network](https://jjh-python667.github.io/projects/network.html) · [平台书 / Platform Folio](https://jjh-python667.github.io/projects/platform-folio.html)
 - **主项目案例 / Lead Case Study:** [JJH Builds 平台介绍与算法算例](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [合成工作回放 / Replay](https://jjh-python667.github.io/jjh-builds-platform-public/) · [脱敏公开仓 / Public Source](https://github.com/jjh-python667/jjh-builds-platform-public)
 
 [![GitHub public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjjh-python667&query=%24.public_repos&label=public%20repos&style=flat-square)](https://github.com/jjh-python667?tab=repositories)
@@ -13,6 +13,7 @@ I am a first-year undergraduate majoring in AI, learning Python and AI workflows
 
 ## 近期动态 / Recent Deliveries
 
+- **2026-12-02 · 作品集动态预览、429 算法走读、项目网络与平台书。** 首页主预览接入 429 限流换路静音短片与 CSS 设备框；案例页第 2 篇算法增加「输入 → 步骤 → 结果」三步走读；新增按真实关系整理的[项目网络](https://jjh-python667.github.io/projects/network.html)与独立[平台书页](https://jjh-python667.github.io/projects/platform-folio.html)（均提供平面降级与键盘阅读支持）。
 - **2026-12-01 · JJH Builds 合成回放、中文文档与算法算例。** 脱敏公开仓发布了中文工作原理和数据流说明，提供请求交付、独立审批、429 限流换路和雷达升维四种分步回放，手机端也能看到当前步骤与异常。作品集案例页提供五个可复算的算法算例，原理和数据架构文档随作品集切换主题。[公开仓 PR #1](https://github.com/jjh-python667/jjh-builds-platform-public/pull/1) · [PR #2](https://github.com/jjh-python667/jjh-builds-platform-public/pull/2) · [PR #4](https://github.com/jjh-python667/jjh-builds-platform-public/pull/4) · [案例页](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [作品集 PR #4](https://github.com/jjh-python667/jjh-python667.github.io/pull/4) · [PR #8](https://github.com/jjh-python667/jjh-python667.github.io/pull/8) · [PR #9](https://github.com/jjh-python667/jjh-python667.github.io/pull/9)。
 - **2026-12-01 · 平台工程独立示例。** 把动态能力雷达（模拟样本从七维逐步升到十维）和后端构建指纹（校验源码相对路径与原始字节）整理成中文示例，使用合成数据并附有本地测试。[查看示例与运行方法](https://github.com/jjh-python667/platform-module-examples)
 - **2026-11-29 · 资讯台与优惠门户进展。** 提交了资讯台 GitHub 登录整合改动，目前在审阅中（[资讯台 PR #5](https://github.com/jjh-python667/newsdesk/pull/5)）；此前已修复 Deal Hunter 在 Workers 上的 GitHub 登录重定向（[Deal Hunter PR #13](https://github.com/jjh-python667/dealhunter/pull/13)）。
