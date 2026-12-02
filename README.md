@@ -31,7 +31,7 @@ Below is a selection of my public projects, notes, and exercises, ordered with *
 
 Personal local AI platform (published as a desensitized source snapshot and synthetic replay): connects Studio task dispatch, independent approvals, checkpoint resume, model channel routing, usage receipts, dynamic capability radar, and build fingerprint verification, with standalone runnable module examples and local tests.
 
-[工作回放 / Replay](https://jjh-python667.github.io/jjh-builds-platform-public/) · [案例介绍 / Case Study](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [算法算例 / Algorithms](https://jjh-python667.github.io/projects/jjh-builds-platform.html#algorithms) · [公开源码 / Source](https://github.com/jjh-python667/jjh-builds-platform-public) · [模块示例 / Examples](https://github.com/jjh-python667/platform-module-examples) · [开发记录 / Development Log](https://jjh-python667.github.io/projects/jjh-builds-platform.html#dev-log)
+[工作回放 / Replay](https://jjh-python667.github.io/jjh-builds-platform-public/) · [案例介绍 / Case Study](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [五个算法算例，含 429 恢复走读 / Algorithms](https://jjh-python667.github.io/projects/jjh-builds-platform.html#algorithms) · [公开源码 / Source](https://github.com/jjh-python667/jjh-builds-platform-public) · [模块示例 / Examples](https://github.com/jjh-python667/platform-module-examples) · [开发记录 / Development Log](https://jjh-python667.github.io/projects/jjh-builds-platform.html#dev-log)
 
 ### [全球羊毛情报中心 · Deal Hunter](https://github.com/jjh-python667/dealhunter)
 
