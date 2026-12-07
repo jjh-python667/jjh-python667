@@ -45,7 +45,7 @@ flowchart LR
 
 ---
 
-## 精选作品 · Featured Works
+## 精选代表作 · Featured Works
 
 ### 一、旗舰平台与系统原型 · Flagship & Systems
 
@@ -69,18 +69,41 @@ flowchart LR
 | **[案头 · ANTOU Office Agent `v3.2`](https://github.com/jjh-python667/antou-office-agent)**<br>`Python · SQLite · openpyxl · python-docx` | 仅监听 `127.0.0.1` 的本地办公 Agent：7 家模型预设、流式输出、保守上下文预算、任务取消与本机会话历史，使用 `Decimal` 汇总金额并校验生成 Excel / Word；**47 项本地测试通过**。 | [源码](https://github.com/jjh-python667/antou-office-agent) · [介绍](https://jjh-python667.github.io/projects/antou-office-agent.html) |
 | **[学习搭子 · Personal Learning Agent `v0.4.0`](https://github.com/jjh-python667/personal-learning-agent)**<br>`Python · FastAPI · SQLite · QQ Bot` | 上传 PDF / DOCX / TXT / MD 按「讲解 → 出题 → 答题 → 续学」分块精学，支持管理员网页邀请与多用户隔离及可选官方 QQ 机器人；**51 项本地测试通过**。 | [源码](https://github.com/jjh-python667/personal-learning-agent) · [介绍](https://jjh-python667.github.io/projects/personal-learning-agent.html) · [免登录示例](https://jjh-python667.github.io/agent.html) |
 
-<details>
-<summary><strong>展开查看全部配套示例、入门练习与技术笔记（其余 5 个公开仓库）</strong></summary>
+---
 
-| 仓库 | 类型 | 说明 | 链接 |
-| :--- | :--- | :--- | :--- |
-| **[platform-module-examples](https://github.com/jjh-python667/platform-module-examples)** | 独立示例 | JJH Builds 7D→10D 动态能力雷达（Node.js 22.18+，6 项测试）与后端源码构建指纹（Python 3.11+，3 项测试）中文短示例。 | [源码](https://github.com/jjh-python667/platform-module-examples) |
-| **[star-wars-mini](https://github.com/jjh-python667/star-wars-mini)** | 入门练习 | Python / Pygame 纵向射击练习，补齐暂停、窗口失焦保护与原子最高分保存，**30 项回归测试**通过。 | [源码](https://github.com/jjh-python667/star-wars-mini) · [介绍](https://jjh-python667.github.io/projects/star-wars-mini.html) |
-| **[grokbot-workflow-notes](https://github.com/jjh-python667/grokbot-workflow-notes)** | 概念笔记 | 连续对话、异步任务、定时例程与多角色协作边界笔记，不含产品源码与密钥。 | [源码](https://github.com/jjh-python667/grokbot-workflow-notes) · [介绍](https://jjh-python667.github.io/projects/grokbot-workflow-notes.html) |
-| **[yujiang-deepseek](https://github.com/jjh-python667/yujiang-deepseek)** | 部署记录 | 「大肥鱼 · 雨酱」本机 DeepSeek 接入记录，公开 2 项独立可测 MIT 集成组件（OneBot 账号校验、B 站只读收件箱）。 | [源码](https://github.com/jjh-python667/yujiang-deepseek) · [介绍](https://jjh-python667.github.io/projects/yujiang-deepseek.html) |
-| **[python-learning](https://github.com/jjh-python667/python-learning)** | 早期笔记 | 大一 Python 入门起点仓库（当前仅收录 `hello.py`，未写代码不标已完成）。 | [源码](https://github.com/jjh-python667/python-learning) |
+## 全项目演进时间轴与理性难度总览 · Full Timeline & Honest Difficulty
 
-</details>
+```mermaid
+flowchart LR
+  P1["Phase 1 · 2026-10~11初 · 起步与基础练习 · L1.0-1.5"] --> P2["Phase 2 · 2026-11上 · 本地 Agent 与集成 · L2.0-2.8"]
+  P2 --> P3["Phase 3 · 2026-11中 · 边缘全栈产品上线 · L2.5-3.0"]
+  P3 --> P4["Phase 4 · 2026-12 · 控制面 / 3D WebGL / 隔离原型 · L3.5"]
+  P4 -.-> P5["下一阶段目标 · L4.0+ 生产级系统与底层深化"]
+```
+
+> **理性难度标尺（满分 5.0，按通用软件工程标准保守自评，不虚标）：**
+> - **`1.0 – 1.5 / 5`**（入门基础）：单文件/教材练习、概念笔记或主页信息整理。
+> - **`2.0 – 2.5 / 5`**（单模块 / 小型应用）：独立可测组件、轻量集成或功能边界清晰的单体 Web/Agent 原型。
+> - **`2.8 – 3.5 / 5`**（中型全栈 / 复杂原型）：多模块联动、边缘缓存与鉴权、状态机对账控制面、实时 WebGL 渲染调优或 OS 级隔离原型。
+> - **`4.0 – 5.0 / 5`**（生产级高并发 / 分布式或安全审计级基础设施）：**当前大一阶段尚无项目达到此档，留作后续工程成长目标。** 多数项目代码与测试在 AI 编程助手协作下完成实现与验证，评分已按真实复杂度和未完成验证项客观压低。
+
+以下按时间顺序完整收录全部 **12 个公开仓库 + 1 项隔离架构展陈专题**：
+
+| 时间 | 项目 | 核心总结（做什么与现况） | 理性难度 | 客观评分依据与边界 |
+| :--- | :--- | :--- | :--- | :--- |
+| `2026-10-12` | **[python-learning](https://github.com/jjh-python667/python-learning)** | 大一 Python 自学起点仓，目前仅收录 `hello.py` 与基础规范配置。 | `★☆☆☆☆`<br>`1.0 / 5` | 单文件打印练习，零外部依赖，记录最原始起点。 |
+| `2026-11-01` | **[grokbot-workflow-notes](https://github.com/jjh-python667/grokbot-workflow-notes)** | 连续对话、异步任务、例程与多角色边界的 Markdown 概念笔记。 | `★☆☆☆☆`<br>`1.0 / 5` | 纯文档梳理，不含可执行代码与自动化测试，重点在概念与脱敏边界。 |
+| `2026-11-01` | **[star-wars-mini](https://github.com/jjh-python667/star-wars-mini)** | Pygame 纵向射击入门练习，补齐暂停、失焦保护、原子写高分与 30 项回归测试。 | `★☆☆☆☆`<br>`1.5 / 5` | 参考教材的单机游戏循环练习；加分点在边界修复与跨平台无头 CI 测试。 |
+| `2026-11-02` | **[jjh-python667](https://github.com/jjh-python667/jjh-python667)** | GitHub 个人主页仓库，统一聚合自我介绍、架构图与全项目时间轴。 | `★☆☆☆☆`<br>`1.0 / 5` | 文档与信息架构呈现，不含运行代码。 |
+| `2026-11-02`<br>→ `11-05` | **[personal-learning-agent](https://github.com/jjh-python667/personal-learning-agent)**<br>`v0.4.0` | FastAPI + SQLite 个人学习 Agent：文档解析、分块精学状态机、网页邀请多用户隔离与可选 QQ 桥接（51 项测试）。 | `★★☆☆☆`<br>`2.5 / 5` | 涵盖鉴权、游标防误推进与文件提取；检索为关键词非向量，公网 HTTPS 与真机联调待补。 |
+| `2026-11-04` | **[yujiang-deepseek](https://github.com/jjh-python667/yujiang-deepseek)** | 本机 DeepSeek 多渠道接入部署笔记，公开 2 项独立 MIT 组件（OneBot 账号校验、B 站只读收件箱）。 | `★★☆☆☆`<br>`2.0 / 5` | 公开部分为两项轻量轮询/守卫组件与运维记录，主工作台与语音/生图服务留在本机。 |
+| `2026-11-09` | **[antou-office-agent](https://github.com/jjh-python667/antou-office-agent)**<br>`v3.2` | 仅监听 `127.0.0.1` 的本地办公 Agent：7 家模型流式适配、上下文预算、`Decimal` 表格汇总与回读校验（47 项测试）。 | `★★★☆☆`<br>`2.8 / 5` | SSE 流解析、多厂商协议差异、金额精度与重启中断恢复较细致；单机单任务原型，无分布式复杂度。 |
+| `2026-11-09` | **[newsdesk](https://github.com/jjh-python667/newsdesk)** | Cloudflare Workers + D1 私人 RSS 阅读台：25 源并发采集、URL 去重、Access RS256 验签（24 项回归）。 | `★★☆☆☆`<br>`2.5 / 5` | 边缘全栈单 Worker 应用，涉及 RS256 校验与 Service Binding 拆分采集；仅面向个人低并发。 |
+| `2026-11-10`<br>→ `11-15` | **[dealhunter](https://github.com/jjh-python667/dealhunter)** | Cloudflare Workers + D1 公开优惠门户：多频道、D1 gzip 快照缓存、可选 GitHub OAuth 同步与防刷反馈（143 项测试 + 33 项浏览器验收）。 | `★★★☆☆`<br>`3.0 / 5` | 真正公网上线的边缘全栈产品，涉及缓存分层失效、防刷限流与较完备测试矩阵；体量属中小型站点。 |
+| `2026-12-01` | **[platform-module-examples](https://github.com/jjh-python667/platform-module-examples)** | 从主平台抽离的 7D→10D 雷达投影（Node.js，6 项测试）与源码字节构建指纹（Python，3 项测试）中文短示例。 | `★★☆☆☆`<br>`2.0 / 5` | 两个精炼自包含模块，设计思路清晰且 1 分钟可复现，整体规模较小。 |
+| `2026-12-01`<br>→ `12-06` | **[jjh-builds-platform-public](https://github.com/jjh-python667/jjh-builds-platform-public)** | 本地 AI 工作平台脱敏公开版：单 `trace_id` 状态机、独立审批与检查点、六因子路由与 429 恢复窗口、官方回执、动态雷达、构建指纹与 4 种回放。 | `★★★☆☆`<br>`3.5 / 5` | **当前架构联动最复杂项**：涵盖事务/幂等/乐观锁与容错选路；仍属单机控制面原型，未经公网高并发实战。 |
+| `2026-11-09`<br>→ `12-07` | **[jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)** | 个人三维典藏书作品集：五章 WebGL 纸雕翻书、自定义着色器、GPU 分档与帧率调优（首帧/翻页卡顿压降）、零 WebGL 降级、7 项 QA 门禁与每日巡检。 | `★★★☆☆`<br>`3.5 / 5` | 静态站骨架不复杂，真正难点在 Three.js 几何/着色器编排与真实帧率排障；无后端业务状态。 |
+| `2026-12-05`<br>*(专题展陈)* | **[JJH Browser & 隔离流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)** | 12-Crate Rust 多环境隔离原型（Win32 JobObject、独占 Profile 锁、AES-GCM 凭证保护）与 VM 快照边界，目前公开脱敏架构专题与交互沙盘。 | `★★★☆☆`<br>`3.5 / 5` | 触及 Windows 进程隔离原语与多层故障边界，门槛高于常规 Web 应用；当前仅公开架构与合成沙盘，实码与逃逸测试待公开。 |
 
 ---
 
@@ -94,18 +117,6 @@ flowchart LR
 | :--- | :--- |
 | **当前主力实践** | `Python` · `TypeScript / JavaScript` · `Rust (进程/沙箱原型)` · `SQLite` · `FastAPI` · `Cloudflare Workers & D1` · `Three.js / WebGL` · `GSAP` · `GitHub Actions` |
 | **下一阶段学习** | `C / C++` · `算法与数据结构` · `NumPy / 科学计算基础` · `Rust 系统并发与快照隔离深化` |
-
----
-
-## 近期交付记录 · Recent Highlights
-
-| 日期 | 里程碑 |
-| :--- | :--- |
-| **2026-12-07** | 深度优化三维典藏书首屏加载与翻页帧率稳定性（HTTP/2 静态加速、异步着色器预热、双峰阴影着色器精简、非首章机关按需构建）。 |
-| **2026-12-06** | 三维典藏书 5 章机关全部成型（手账抽卡、宝塔日晷、429 穿窗光隧）并补齐命令板同源检索与 7 项自动化 QA 门禁。 |
-| **2026-12-05** | 公开 [JJH Browser（Rust）与三层隔离执行流水线](https://jjh-python667.github.io/projects/isolation-architecture.html) 脱敏架构专题与交互沙盘。 |
-| **2026-12-01** | 发布 [JJH Builds](https://github.com/jjh-python667/jjh-builds-platform-public) 4 种合成工作回放、主题化中文原理/架构文档、5 个算法算例及 [独立模块示例](https://github.com/jjh-python667/platform-module-examples)。 |
-| **2026-11-15** | Deal Hunter 门户与可选 GitHub 登录同步上线；学习搭子 `v0.4.0` 与案头 `v3.2` 完成本地回归测试。 |
 
 ---
 
