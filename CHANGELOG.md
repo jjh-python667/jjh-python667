@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-15
+
+### Added
+
+- 在顶部徽章、快速导航、**精选代表作（旗舰平台与系统原型）** 与 **全项目演进时间轴（`2026-12-10` → `12-15`）** 中正式收录旗舰新作 **[跑团编年史 · TRPG Chronicle (`tavern-chronicle`)](https://github.com/jjh-python667/tavern-chronicle)**，完整标注 170 项测试、500 局模拟、6 套 Edge 回归及已知实机边界。
+
+### Changed
+
+- 同步中英双语个人介绍与技术栈（新增 `Tauri v2`、`React 19`、`Fastify / WebSocket`），全量时间轴统计更新为 **13 个公开仓库 + 1 项隔离架构展陈专题**。
+
 ## 2026-12-08
 
 ### Added

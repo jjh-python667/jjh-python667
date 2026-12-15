@@ -2,18 +2,19 @@
 
 # 工匠 · jjh-python667
 
-**人工智能专业大一学生 · 可审计 AI 工作流 · Rust 多环境隔离 · 三维交互 Web 作品集**
+**人工智能专业大一学生 · 可审计 AI 工作流 · 确定性跑团桌面端 · Rust 多环境隔离 · 三维交互 Web 作品集**
 
-*First-year AI Undergraduate · Auditable AI Workflows · Systems Isolation · Interactive 3D Web*
+*First-year AI Undergraduate · Auditable AI Workflows · Deterministic TRPG Desktop · Systems Isolation · Interactive 3D Web*
 
 [![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-jjhbuilds.com-9A6B1F?style=flat-square)](https://jjhbuilds.com/)
+[![TRPG Chronicle](https://img.shields.io/badge/TRPG_Chronicle-Tauri_v2_Desktop-8C5A2B?style=flat-square)](https://github.com/jjh-python667/tavern-chronicle)
 [![GitHub Pages](https://img.shields.io/badge/Pages_Mirror-jjh--python667.github.io-2F4858?style=flat-square)](https://jjh-python667.github.io/)
 [![429 Replay](https://img.shields.io/badge/429_Replay-Interactive_Demo-B45309?style=flat-square)](https://jjh-python667.github.io/jjh-builds-platform-public/?scenario=fallback&step=3)
 [![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjjh-python667&query=%24.public_repos&label=public%20repos&style=flat-square&color=374151)](https://github.com/jjh-python667?tab=repositories)
 [![GitHub Stars](https://img.shields.io/github/stars/jjh-python667?style=flat-square&color=9A6B1F)](https://github.com/jjh-python667?tab=repositories)
 [![GitHub Followers](https://img.shields.io/github/followers/jjh-python667?style=flat-square&color=2F4858)](https://github.com/jjh-python667?tab=followers)
 
-[三维典藏书作品集](https://jjhbuilds.com/) · [Pages 镜像](https://jjh-python667.github.io/) · [JJH Builds 案例与算例](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [429 换路回放](https://jjh-python667.github.io/jjh-builds-platform-public/?scenario=fallback&step=3) · [隔离架构沙盘](https://jjh-python667.github.io/projects/isolation-architecture.html) · [平台结构树](https://jjh-python667.github.io/projects/platform-tree.html) · [项目网络](https://jjh-python667.github.io/projects/network.html)
+[三维典藏书作品集](https://jjhbuilds.com/) · [跑团编年史](https://github.com/jjh-python667/tavern-chronicle) · [Pages 镜像](https://jjh-python667.github.io/) · [JJH Builds 案例与算例](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [429 换路回放](https://jjh-python667.github.io/jjh-builds-platform-public/?scenario=fallback&step=3) · [隔离架构沙盘](https://jjh-python667.github.io/projects/isolation-architecture.html) · [平台结构树](https://jjh-python667.github.io/projects/platform-tree.html) · [项目网络](https://jjh-python667.github.io/projects/network.html)
 
 </div>
 
@@ -21,9 +22,9 @@
 
 ## 关于我 · About Me
 
-我是人工智能专业的大一学生，专注于**可追踪、可复核的 AI 工作流与系统原型**。目前投入最多的是 **JJH Builds 本地 AI 工作平台**、**12-Crate Rust 多环境隔离与 VM 快照原型**，以及首页采用 Three.js 手工三维纸雕典藏书的个人作品集。我习惯先理清状态机、隔离边界和核对口径，再借助 AI 编程助手完成实现、本地测试与迭代；公开仓库里的内容均经过脱敏，并尽量附带可复现的测试或合成回放。
+我是人工智能专业的大一学生，专注于**可追踪、可复核的 AI 工作流、确定性互动软件与系统原型**。目前投入最多的是 **跑团编年史（TRPG Chronicle）确定性桌面端与联机跑团引擎**、**JJH Builds 本地 AI 工作平台**、**12-Crate Rust 多环境隔离与 VM 快照原型**，以及首页采用 Three.js 手工三维纸雕典藏书的个人作品集。我习惯先理清状态机、隔离边界和核对口径，再借助 AI 编程助手完成实现、本地测试与迭代；公开仓库里的内容均经过脱敏，并尽量附带可复现的测试或合成回放。
 
-I am a first-year undergraduate majoring in AI, building **auditable AI workflows**, **process/VM isolation prototypes**, and **interactive web products**. My current work centers on **JJH Builds** (a local AI control plane linked end-to-end by a single `trace_id`), a **12-crate Rust multi-environment isolation prototype**, live **Cloudflare Workers + D1** web apps, and a **Three.js 3D interactive archive book portfolio**. Next, I plan to deepen my foundations in **C / C++**, **algorithms**, and **NumPy**.
+I am a first-year undergraduate majoring in AI, building **auditable AI workflows**, **deterministic interactive desktop apps**, **process/VM isolation prototypes**, and **interactive 3D web products**. My current work centers on **TRPG Chronicle** (a Tauri v2 + React 19 + Fastify + `node:sqlite` event-sourced CoC 7e & D&D 5e tabletop with seat-scoped Fog of War and LAN/mobile multiplayer), **JJH Builds** (a local AI control plane linked end-to-end by a single `trace_id`), a **12-crate Rust multi-environment isolation prototype**, live **Cloudflare Workers + D1** web apps, and a **Three.js 3D interactive archive book portfolio**. Next, I plan to deepen my foundations in **C / C++**, **algorithms**, and **NumPy**.
 
 ---
 
@@ -51,6 +52,7 @@ flowchart LR
 
 | 项目 | 核心方向与已验证能力 | 入口 |
 | :--- | :--- | :--- |
+| **[跑团编年史 · TRPG Chronicle](https://github.com/jjh-python667/tavern-chronicle)**<br>`TypeScript · Tauri v2 · React 19 · Fastify · node:sqlite` | 面向 CoC 7e 与 D&D 5e 的确定性事件溯源桌面端与手机扫码联机跑团软件：AI 仅负责意图提议与叙事、服务端权威裁决全部骰点/理智/法术位/推理与命运卡；全路径席位级战争迷雾、断线增量补拉与动作幂等、双模型降延迟与三层记忆、10 套官方剧本、34 幅复古水彩插画与动态天气背景；通过 **170 项单测与集成测试**、**500 局自动化模拟零崩溃** 与 **6 套 Edge Playwright 回归**。 | [源码与说明](https://github.com/jjh-python667/tavern-chronicle) · [架构不变量](https://github.com/jjh-python667/tavern-chronicle/blob/main/docs/ARCHITECTURE.md) · [视觉图库](https://github.com/jjh-python667/tavern-chronicle/blob/main/ASSETS_MANIFEST.md) · [v2.1 终审实测](https://github.com/jjh-python667/tavern-chronicle/blob/main/EVALUATION_REPORT_V21.md) |
 | **[JJH Builds 平台](https://github.com/jjh-python667/jjh-builds-platform-public)**<br>`Python · TypeScript · SQLite` | 本地 AI 工作平台与控制面脱敏公开版：单 `trace_id` 闭环、独立审批与检查点续跑、六因子路由评分与 429 冷却恢复窗口、官方用量回执、7D→10D 动态雷达与构建指纹；附 6 个可独立打包模块与 4 种合成工作回放。 | [公开源码](https://github.com/jjh-python667/jjh-builds-platform-public) · [429 回放](https://jjh-python667.github.io/jjh-builds-platform-public/?scenario=fallback&step=3) · [案例与 5 算例](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [独立短示例](https://github.com/jjh-python667/platform-module-examples) |
 | **[JJH Browser & 隔离执行流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)**<br>`Rust · Win32 · VM · SQLite` | 12-Crate Rust 多环境隔离原型：基于 Win32 JobObject、独占 Profile 锁与 AES-GCM 凭证保护构建 L1 进程沙箱，叠加 L2 虚拟机快照边界与 L3 单舱熔断调度状态机；公开脱敏架构专题与交互沙盘。 | [架构专题与沙盘](https://jjh-python667.github.io/projects/isolation-architecture.html) |
 | **[三维典藏书作品集](https://github.com/jjh-python667/jjh-python667.github.io)**<br>`Three.js · WebGL · GSAP · Node.js` | 桌面端五章实时三维纸雕古籍开场（金丝步步锦、429 穿窗微缩展厅、三层隔离拉签、手账抽卡、宝塔日晷）、动态光绸背景与多档 GPU 自适应帧率；移动端与减少动态自动零 WebGL 回退；含 7 项自动化 QA 门禁与每日巡检。 | [主站体验](https://jjhbuilds.com/) · [Pages 镜像](https://jjh-python667.github.io/) · [源码](https://github.com/jjh-python667/jjh-python667.github.io) |
@@ -77,7 +79,7 @@ flowchart LR
 flowchart LR
   P1["Phase 1 · 2026-10~11初 · 起步与基础练习 · L1.0-1.5"] --> P2["Phase 2 · 2026-11上 · 本地 Agent 与集成 · L2.0-2.8"]
   P2 --> P3["Phase 3 · 2026-11中 · 边缘全栈产品上线 · L2.5-3.0"]
-  P3 --> P4["Phase 4 · 2026-12 · 控制面 / 3D WebGL / 隔离原型 · L3.5"]
+  P3 --> P4["Phase 4 · 2026-12 · 控制面 / 3D WebGL / 隔离原型 / 跑团桌面端 · L3.5"]
   P4 -.-> P5["下一阶段目标 · L4.0+ 生产级系统与底层深化"]
 ```
 
@@ -87,7 +89,7 @@ flowchart LR
 > - **`2.8 – 3.5 / 5`**（中型全栈 / 复杂原型）：多模块联动、边缘缓存与鉴权、状态机对账控制面、实时 WebGL 渲染调优或 OS 级隔离原型。
 > - **`4.0 – 5.0 / 5`**（生产级高并发 / 分布式或安全审计级基础设施）：**当前大一阶段尚无项目达到此档，留作后续工程成长目标。** 多数项目代码与测试在 AI 编程助手协作下完成实现与验证，评分已按真实复杂度和未完成验证项客观压低。
 
-以下按时间顺序完整收录全部 **12 个公开仓库 + 1 项隔离架构展陈专题**：
+以下按时间顺序完整收录全部 **13 个公开仓库 + 1 项隔离架构展陈专题**：
 
 | 时间 | 项目 | 核心总结（做什么与现况） | 理性难度 | 客观评分依据与边界 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -104,6 +106,7 @@ flowchart LR
 | `2026-12-01`<br>→ `12-06` | **[jjh-builds-platform-public](https://github.com/jjh-python667/jjh-builds-platform-public)** | 本地 AI 工作平台脱敏公开版：单 `trace_id` 状态机、独立审批与检查点、六因子路由与 429 恢复窗口、官方回执、动态雷达、构建指纹与 4 种回放。 | `★★★☆☆`<br>`3.5 / 5` | **当前架构联动最复杂项**：涵盖事务/幂等/乐观锁与容错选路；仍属单机控制面原型，未经公网高并发实战。 |
 | `2026-11-09`<br>→ `12-07` | **[jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)** | 个人三维典藏书作品集：五章 WebGL 纸雕翻书、自定义着色器、GPU 分档与帧率调优（首帧/翻页卡顿压降）、零 WebGL 降级、7 项 QA 门禁与每日巡检。 | `★★★☆☆`<br>`3.5 / 5` | 静态站骨架不复杂，真正难点在 Three.js 几何/着色器编排与真实帧率排障；无后端业务状态。 |
 | `2026-12-05`<br>*(专题展陈)* | **[JJH Browser & 隔离流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)** | 12-Crate Rust 多环境隔离原型（Win32 JobObject、独占 Profile 锁、AES-GCM 凭证保护）与 VM 快照边界，目前公开脱敏架构专题与交互沙盘。 | `★★★☆☆`<br>`3.5 / 5` | 触及 Windows 进程隔离原语与多层故障边界，门槛高于常规 Web 应用；当前仅公开架构与合成沙盘，实码与逃逸测试待公开。 |
+| `2026-12-10`<br>→ `12-15` | **[tavern-chronicle](https://github.com/jjh-python667/tavern-chronicle)** | 跑团编年史（Tauri v2 + React 19 + Fastify + `node:sqlite`）：CoC 7e / D&D 5e 确定性事件溯源桌面与局域网联机跑团端，含席位级战争迷雾、WS 增量补拉、10 套官方模组、34 幅水彩插画、动态天气背景与新手引导（170 项测试 + 500 局模拟 + 6 套 Edge 回归）。 | `★★★☆☆`<br>`3.5 / 5` | 事件溯源重放、分支隔离/锁骰、受众过滤与 Sidecar 桌面封装链路完整；属单房主局域网/隧道桌游端，实机手机软键盘与长时多人联机压测待补。 |
 
 ---
 
@@ -115,7 +118,7 @@ flowchart LR
 
 | 维度 | 内容 |
 | :--- | :--- |
-| **当前主力实践** | `Python` · `TypeScript / JavaScript` · `Rust (进程/沙箱原型)` · `SQLite` · `FastAPI` · `Cloudflare Workers & D1` · `Three.js / WebGL` · `GSAP` · `GitHub Actions` |
+| **当前主力实践** | `Python` · `TypeScript / JavaScript` · `Tauri v2 / Rust (桌面与进程隔离原型)` · `React 19` · `Fastify / WebSocket` · `SQLite` · `FastAPI` · `Cloudflare Workers & D1` · `Three.js / WebGL` · `GSAP` · `GitHub Actions` |
 | **下一阶段学习** | `C / C++` · `算法与数据结构` · `NumPy / 科学计算基础` · `Rust 系统并发与快照隔离深化` |
 
 ---
