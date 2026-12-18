@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-18
+
+### Changed
+
+- 将 **[跑团编年史 · TRPG Chronicle](https://github.com/jjh-python667/tavern-chronicle)** 展示口径同步至正式版 **`v2.0.0`**（`31` 个可玩世界 + `2` 部 AI 旗舰剧场、`315` 项测试 [core `163` + server `152`]、`300` 局模拟、`16` 套 Edge 回归），并将原根目录审计报告链接切换为稳定的 `RELEASE_NOTES_V200.md`，避免审计文件归档到 `docs/audits/` 后失效。
+- 同步最新已验证的测试数据：**Deal Hunter**（`181` 项本地测试）与 **Newsdesk**（`26` 项本地回归测试），并更新作品集时间轴日期至 `2026-12-16`。
+
 ## 2026-12-15
 
 ### Added
