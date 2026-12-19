@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-19
+
+### Added
+
+- 在个人主页列出 [AI 期末冲刺工作台 v1.0.0](https://github.com/jjh-python667/ai-finals-workbench/releases/tag/v1.0.0)、[AIStudyPlugins v1.1.0](https://github.com/jjh-python667/AIStudyPlugins/releases/tag/v1.1.0) 和 [tg-comic-dl v1.0.0](https://github.com/jjh-python667/tg-comic-dl/releases/tag/v1.0.0) 的尝试方法、版本说明和对应 CI 记录。
+- 补入成绩册练习、AI 账号中心、JJH Browser 和工作区归档工具。项目时间轴现收录 20 个公开仓库及 1 个架构专题，并链接到[个人成长记录](https://jjh-python667.github.io/#growth)。
+
 ## 2026-12-18
 
 ### Changed

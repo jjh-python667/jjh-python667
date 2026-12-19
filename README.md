@@ -20,6 +20,20 @@
 
 ---
 
+## 近期发布 · Latest releases
+
+**2026-12-19** · 为准备期末考试，我把制卡、模拟考和错题复习串了起来。讲义里的公式可以做成闪卡，模拟考答错的题会回到错题本，下一轮复习还能接着上次的进度。
+
+| 版本 | 可以直接试什么 | 验证记录 |
+| :--- | :--- | :--- |
+| [AI 期末冲刺工作台 v1.0.0](https://github.com/jjh-python667/ai-finals-workbench/releases/tag/v1.0.0) | 用 24 张起步卡试一次 FSRS-5 复习，离线查看公式和分步推导。 | [Node 22 / 24 各 44 项](https://github.com/jjh-python667/ai-finals-workbench/actions/runs/50479120814) |
+| [AIStudyPlugins v1.1.0](https://github.com/jjh-python667/AIStudyPlugins/releases/tag/v1.1.0) | 从讲义提取候选卡，导出 Anki TSV，或直接同步到工作台。 | [4 个插件、6 个 MCP 工具](https://github.com/jjh-python667/AIStudyPlugins/actions/runs/50479128606) |
+| [tg-comic-dl v1.0.0](https://github.com/jjh-python667/tg-comic-dl/releases/tag/v1.0.0) | 不登录 Telegram 也能用示例包体验封面墙和内置阅读器。 | [Python 3.9 / 3.11 各 204 项，UI 4 项](https://github.com/jjh-python667/tg-comic-dl/actions/runs/50483878705) |
+
+[个人成长记录](https://jjh-python667.github.io/#growth) · [历次交付](https://jjh-python667.github.io/#updates) · [主页更新日志](https://github.com/jjh-python667/jjh-python667/blob/main/CHANGELOG.md)
+
+---
+
 ## 关于我 · About Me
 
 我是人工智能专业的大一学生，专注于**可追踪、可复核的 AI 工作流、确定性互动软件与系统原型**。目前投入最多的是 **跑团编年史（TRPG Chronicle）确定性桌面端与联机跑团引擎**、**JJH Builds 本地 AI 工作平台**、**12-Crate Rust 多环境隔离与 VM 快照原型**，以及首页采用 Three.js 手工三维纸雕典藏书的个人作品集。我习惯先理清状态机、隔离边界和核对口径，再借助 AI 编程助手完成实现、本地测试与迭代；公开仓库里的内容均经过脱敏，并尽量附带可复现的测试或合成回放。
@@ -54,7 +68,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **[跑团编年史 · TRPG Chronicle `v2.0.0`](https://github.com/jjh-python667/tavern-chronicle)**<br>`TypeScript · Tauri v2 · React 19 · Fastify · node:sqlite` | 面向 CoC 7e 与 D&D 5e 的确定性事件溯源桌面端与手机扫码联机跑团软件：内置**新手 2 分钟 4 拍冷开场**（零 API Key 离线即玩）与 2×2 实时胜率引导；联机支持**房主单端配模型/全桌免装免 Key 扫码共享**与 `403` 密钥隔离（真人 KP 默认零模型消耗），服务端权威裁决全部骰点/理智/法术位/推理与命运卡，AI 仅提议意图与写旁白；含全路径战争迷雾、WS 断线补拉与幂等、AI 隐形导演动态难度、道具/推理板/活态 NPC/神谕与结团海报闭环、**31 个可玩世界 + 2 部 AI 旗舰剧场**（《第十三件拍品》《白昼溺亡于第四站台》）、**12 套带动态交互门与服务端暗门隔离的 VTT 战图**、**36 幅复古水彩插画**与**三层动态背景**；通过 **315 项测试**（core `163` + server `152`）、**300 局模拟**及 **16 套 Edge 回归**。 | [作品集展示与截图](https://jjh-python667.github.io/projects/tavern-chronicle.html) · [新手与机制详解](https://jjh-python667.github.io/projects/tavern-chronicle.html#beginner) · [源码与说明](https://github.com/jjh-python667/tavern-chronicle) · [架构不变量](https://github.com/jjh-python667/tavern-chronicle/blob/main/docs/ARCHITECTURE.md) · [v2.0.0 发布说明](https://github.com/jjh-python667/tavern-chronicle/blob/main/RELEASE_NOTES_V200.md) |
 | **[JJH Builds 平台](https://github.com/jjh-python667/jjh-builds-platform-public)**<br>`Python · TypeScript · SQLite` | 本地 AI 工作平台与控制面脱敏公开版：单 `trace_id` 闭环、独立审批与检查点续跑、六因子路由评分与 429 冷却恢复窗口、官方用量回执、7D→10D 动态雷达与构建指纹；附 6 个可独立打包模块与 4 种合成工作回放。 | [公开源码](https://github.com/jjh-python667/jjh-builds-platform-public) · [429 回放](https://jjh-python667.github.io/jjh-builds-platform-public/?scenario=fallback&step=3) · [案例与 5 算例](https://jjh-python667.github.io/projects/jjh-builds-platform.html) · [独立短示例](https://github.com/jjh-python667/platform-module-examples) |
-| **[JJH Browser & 隔离执行流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)**<br>`Rust · Win32 · VM · SQLite` | 12-Crate Rust 多环境隔离原型：基于 Win32 JobObject、独占 Profile 锁与 AES-GCM 凭证保护构建 L1 进程沙箱，叠加 L2 虚拟机快照边界与 L3 单舱熔断调度状态机；公开脱敏架构专题与交互沙盘。 | [架构专题与沙盘](https://jjh-python667.github.io/projects/isolation-architecture.html) |
+| **[JJH Browser & 隔离执行流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)**<br>`Rust · Win32 · VM · SQLite` | 12-Crate Rust 多环境隔离原型：基于 Win32 JobObject、独占 Profile 锁与 AES-GCM 凭证保护构建 L1 进程沙箱，叠加 L2 虚拟机快照边界与 L3 单舱熔断调度状态机；公开脱敏架构专题与交互沙盘。 | [源码](https://github.com/jjh-python667/jjh-browser-v1-m1) · [架构专题与沙盘](https://jjh-python667.github.io/projects/isolation-architecture.html) |
 | **[三维典藏书作品集](https://github.com/jjh-python667/jjh-python667.github.io)**<br>`Three.js · WebGL · GSAP · Node.js` | 桌面端五章实时三维纸雕古籍开场（金丝步步锦、429 穿窗微缩展厅、三层隔离拉签、手账抽卡、宝塔日晷）、动态光绸背景与多档 GPU 自适应帧率；移动端与减少动态自动零 WebGL 回退；含 7 项自动化 QA 门禁与每日巡检。 | [主站体验](https://jjhbuilds.com/) · [Pages 镜像](https://jjh-python667.github.io/) · [源码](https://github.com/jjh-python667/jjh-python667.github.io) |
 
 ### 二、线上边缘产品 · Live Edge Products
@@ -89,7 +103,7 @@ flowchart LR
 > - **`2.8 – 3.5 / 5`**（中型全栈 / 复杂原型）：多模块联动、边缘缓存与鉴权、状态机对账控制面、实时 WebGL 渲染调优或 OS 级隔离原型。
 > - **`4.0 – 5.0 / 5`**（生产级高并发 / 分布式或安全审计级基础设施）：**当前大一阶段尚无项目达到此档，留作后续工程成长目标。** 多数项目代码与测试在 AI 编程助手协作下完成实现与验证，评分已按真实复杂度和未完成验证项客观压低。
 
-以下按时间顺序完整收录全部 **13 个公开仓库 + 1 项隔离架构展陈专题**：
+截至 2026-12-19，共收录 **20 个公开仓库**和 **1 项隔离架构展陈专题**。时间轴按项目进展排列，难度栏的「—」表示暂未自评。
 
 | 时间 | 项目 | 核心总结（做什么与现况） | 理性难度 | 客观评分依据与边界 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -104,9 +118,16 @@ flowchart LR
 | `2026-11-10`<br>→ `11-15` | **[dealhunter](https://github.com/jjh-python667/dealhunter)** | Cloudflare Workers + D1 公开优惠门户：多频道、D1 gzip 快照缓存、可选 GitHub OAuth 同步与防刷反馈（181 项测试 + 33 项浏览器验收）。 | `★★★☆☆`<br>`3.0 / 5` | 真正公网上线的边缘全栈产品，涉及缓存分层失效、防刷限流与较完备测试矩阵；体量属中小型站点。 |
 | `2026-12-01` | **[platform-module-examples](https://github.com/jjh-python667/platform-module-examples)** | 从主平台抽离的 7D→10D 雷达投影（Node.js，6 项测试）与源码字节构建指纹（Python，3 项测试）中文短示例。 | `★★☆☆☆`<br>`2.0 / 5` | 两个精炼自包含模块，设计思路清晰且 1 分钟可复现，整体规模较小。 |
 | `2026-12-01`<br>→ `12-06` | **[jjh-builds-platform-public](https://github.com/jjh-python667/jjh-builds-platform-public)** | 本地 AI 工作平台脱敏公开版：单 `trace_id` 状态机、独立审批与检查点、六因子路由与 429 恢复窗口、官方回执、动态雷达、构建指纹与 4 种回放。 | `★★★☆☆`<br>`3.5 / 5` | **当前架构联动最复杂项**：涵盖事务/幂等/乐观锁与容错选路；仍属单机控制面原型，未经公网高并发实战。 |
-| `2026-11-09`<br>→ `12-16` | **[jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)** | 个人三维典藏书作品集：五章 WebGL 纸雕翻书、自定义着色器、GPU 分档与帧率调优（首帧/翻页卡顿压降）、零 WebGL 降级、收口收录 10 项精选作品与《跑团编年史 v2.0.0》详尽案例/实机截图、7 项 QA 门禁与每日巡检。 | `★★★☆☆`<br>`3.5 / 5` | 静态站骨架不复杂，真正难点在 Three.js 几何/着色器编排与真实帧率排障；无后端业务状态。 |
-| `2026-12-05`<br>*(专题展陈)* | **[JJH Browser & 隔离流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)** | 12-Crate Rust 多环境隔离原型（Win32 JobObject、独占 Profile 锁、AES-GCM 凭证保护）与 VM 快照边界，目前公开脱敏架构专题与交互沙盘。 | `★★★☆☆`<br>`3.5 / 5` | 触及 Windows 进程隔离原语与多层故障边界，门槛高于常规 Web 应用；当前仅公开架构与合成沙盘，实码与逃逸测试待公开。 |
+| `2026-11-09`<br>→ `12-19` | **[jjh-python667.github.io](https://github.com/jjh-python667/jjh-python667.github.io)** | 个人三维典藏书作品集：五章 WebGL 纸雕翻书、自定义着色器、GPU 分档与帧率调优（首帧/翻页卡顿压降）、零 WebGL 降级、收录 10 项精选作品与《跑团编年史 v2.0.0》详尽案例/实机截图、7 项 QA 门禁与每日巡检。 | `★★★☆☆`<br>`3.5 / 5` | 静态站骨架不复杂，真正难点在 Three.js 几何/着色器编排与真实帧率排障；无后端业务状态。 |
+| `2026-12-05`<br>*(专题展陈)* | **[JJH Browser & 隔离流水线](https://jjh-python667.github.io/projects/isolation-architecture.html)** | 12-Crate Rust 多环境隔离原型（Win32 JobObject、独占 Profile 锁、AES-GCM 凭证保护）与 VM 快照边界，目前公开脱敏架构专题与交互沙盘。 | `★★★☆☆`<br>`3.5 / 5` | 触及 Windows 进程隔离原语与多层故障边界，门槛高于常规 Web 应用；[Rust 原型源码](https://github.com/jjh-python667/jjh-browser-v1-m1)已公开，专题页展示合成场景。 |
 | `2026-12-10`<br>→ `12-16` | **[tavern-chronicle](https://github.com/jjh-python667/tavern-chronicle)** | 跑团编年史 `v2.0.0`（[作品集案例](https://jjh-python667.github.io/projects/tavern-chronicle.html) · Tauri v2 + React 19 + Fastify + `node:sqlite`）：CoC 7e / D&D 5e 确定性事件溯源桌面与局域网联机跑团端，含席位级战争迷雾、WS 增量补拉、31 个可玩世界 + 2 部 AI 旗舰剧场、12 张带服务端暗门隔离交互门的 VTT 战图、36 幅水彩插画、场景探索点与三层动态背景（315 项测试 + 300 局模拟 + 16 套 Edge 回归）。 | `★★★☆☆`<br>`3.5 / 5` | 事件溯源重放、分支隔离/锁骰、暗门/盲区受众过滤与 Sidecar 桌面封装链路完整；属单房主局域网/隧道桌游端，真机触屏、耳机听感与长时多人联机压测待补。 |
+| `2026-12-18` | **[day1-gradebook](https://github.com/jjh-python667/day1-gradebook)** | 用 Python 实现成绩册，练习为类编写单元测试。 | — | 仅用标准库，可直接运行 `unittest`。 |
+| `2026-12-18` | **[account-hub](https://github.com/jjh-python667/account-hub)** | 在本机查看多个 AI 平台的账号和额度。 | — | 本机面板依赖 Windows UI Automation。 |
+| `2026-12-18` | **[jjh-browser-v1-m1](https://github.com/jjh-python667/jjh-browser-v1-m1)** | 公开 JJH Browser 的 12 个 Rust crate，展示如何管理不同浏览器环境和伴随进程。 | — | 用 Win32 作业对象管理进程树，用独占锁避免重复打开同一份配置。 |
+| `2026-12-18` | **[sys-compress-pack](https://github.com/jjh-python667/sys-compress-pack)** | 用 Python 标准库审计工作区、检索记录、压缩归档和回滚。 | — | 默认在独立目录中运行，支持先做只读检查。 |
+| `2026-12-18`<br>→ `12-19` | **[AIStudyPlugins](https://github.com/jjh-python667/AIStudyPlugins)** | `v1.1.0` 将资料提取、制卡和错题管理接入 MCP。 | — | 并发测试中保留 24 条错题、25 张卡及原有复习进度。 |
+| `2026-12-19` | **[ai-finals-workbench](https://github.com/jjh-python667/ai-finals-workbench)** | `v1.0.0` 在本机串联复习调度、限时模拟考和错题回顾。 | — | 用 Edge 验证五个视图、两种屏幕宽度和千条记录的搜索。 |
+| `2026-12-19` | **[tg-comic-dl](https://github.com/jjh-python667/tg-comic-dl)** | `v1.0.0` 支持按限额下载，按封面浏览，并在浏览器里阅读漫画、小说或观看视频。 | — | 局域网只读。Windows 与 Ubuntu 均通过自动化检查。 |
 
 ---
 
